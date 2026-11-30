@@ -62,7 +62,9 @@ Memory.fit recommends nothing itself: the plans are your AI's, the data is yours
 - Terms: https://memory.fit/terms
 - Support: support@memory.fit
 - Glama: https://glama.ai/mcp/servers/Fun-Management-SRL/memory-fit-mcp
+- Glama connector: https://glama.ai/mcp/connectors/fit.memory/memory-fit
 
 [![Memory.fit MCP server on Glama](https://glama.ai/mcp/servers/Fun-Management-SRL/memory-fit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Fun-Management-SRL/memory-fit-mcp)
+[![Memory.fit MCP connector](https://glama.ai/mcp/connectors/fit.memory/memory-fit/badges/score.svg)](https://glama.ai/mcp/connectors/fit.memory/memory-fit)
 
 The connection settings in this repository are MIT licensed. Memory.fit, the server and the app are not.
