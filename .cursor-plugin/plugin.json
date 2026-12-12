@@ -1,6 +1,7 @@
 {
   "name": "memory-fit",
-  "description": "Your training, sleep, recovery and fuel in one place for your AI: it reads your week and writes your plans back to the Memory.fit app.",
+  "displayName": "Memory.fit",
+  "description": "The memory layer for an athlete's AI: your training, sleep, recovery and fuel in one place, for your AI to read and, when you ask, to plan sessions, log meals and set daily targets.",
   "version": "1.0.0",
   "author": { "name": "Memory.fit", "email": "support@memory.fit" },
   "homepage": "https://memory.fit",
