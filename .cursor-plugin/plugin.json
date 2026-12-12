@@ -1,6 +1,7 @@
 {
   "name": "memory-fit",
-  "description": "Your training, sleep, recovery and fuel in one place for your AI: it reads your week and writes your plans back to the Memory.fit app.",
+  "displayName": "Memory.fit",
+  "description": "Connects your watch and health apps to your AI: Garmin, Apple Watch, COROS, WHOOP, Oura and 40+ more. Your AI reads your workouts, sleep, recovery and fuel, plans your training, and sends the sessions back to your watch.",
   "version": "1.0.0",
   "author": { "name": "Memory.fit", "email": "support@memory.fit" },
   "homepage": "https://memory.fit",
