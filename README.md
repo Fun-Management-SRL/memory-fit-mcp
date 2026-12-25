@@ -1,5 +1,7 @@
 # Memory.fit MCP
 
+[![Listed on Best MCP](https://bestmcp.it/badge/listed.svg?theme=mono)](https://bestmcp.it/?utm_source=badge&utm_medium=site&utm_campaign=badge)
+
 <img src="assets/logo.png" alt="Memory.fit" width="96" align="right">
 
 **Memory.fit** keeps your training, sleep, recovery and fuel in one place for the AI you already use. Your AI reads workouts from your watch and apps, sleep and HRV, and what you ate, then writes your week back: sessions, daily targets and meal plans, which show in the [Memory.fit app](https://memory.fit/app) on iPhone and Android.
